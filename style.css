@@ -1,0 +1,6 @@
+:root { color-scheme: light dark; }
+body { max-width: 42rem; margin: 0 auto; padding: 3rem 1.25rem; font: 1rem/1.8 system-ui, "Hiragino Sans", "Yu Gothic UI", Meiryo, sans-serif; }
+h1 { font-size: 1.6rem; line-height: 1.4; }
+h2 { font-size: 1.15rem; margin-top: 2.2rem; }
+footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid #8886; font-size: .9rem; }
+code { font-family: Consolas, Menlo, monospace; }
